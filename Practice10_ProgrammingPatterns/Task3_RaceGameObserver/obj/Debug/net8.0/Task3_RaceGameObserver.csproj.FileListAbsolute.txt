@@ -1,0 +1,14 @@
+D:\C_Sharp_Practics\Practice10_ProgrammingPatterns\Task3_RaceGameObserver\bin\Debug\net8.0\Task3_RaceGameObserver.exe
+D:\C_Sharp_Practics\Practice10_ProgrammingPatterns\Task3_RaceGameObserver\bin\Debug\net8.0\Task3_RaceGameObserver.deps.json
+D:\C_Sharp_Practics\Practice10_ProgrammingPatterns\Task3_RaceGameObserver\bin\Debug\net8.0\Task3_RaceGameObserver.runtimeconfig.json
+D:\C_Sharp_Practics\Practice10_ProgrammingPatterns\Task3_RaceGameObserver\bin\Debug\net8.0\Task3_RaceGameObserver.dll
+D:\C_Sharp_Practics\Practice10_ProgrammingPatterns\Task3_RaceGameObserver\bin\Debug\net8.0\Task3_RaceGameObserver.pdb
+D:\C_Sharp_Practics\Practice10_ProgrammingPatterns\Task3_RaceGameObserver\obj\Debug\net8.0\Task3_RaceGameObserver.GeneratedMSBuildEditorConfig.editorconfig
+D:\C_Sharp_Practics\Practice10_ProgrammingPatterns\Task3_RaceGameObserver\obj\Debug\net8.0\Task3_RaceGameObserver.AssemblyInfoInputs.cache
+D:\C_Sharp_Practics\Practice10_ProgrammingPatterns\Task3_RaceGameObserver\obj\Debug\net8.0\Task3_RaceGameObserver.AssemblyInfo.cs
+D:\C_Sharp_Practics\Practice10_ProgrammingPatterns\Task3_RaceGameObserver\obj\Debug\net8.0\Task3_RaceGameObserver.csproj.CoreCompileInputs.cache
+D:\C_Sharp_Practics\Practice10_ProgrammingPatterns\Task3_RaceGameObserver\obj\Debug\net8.0\Task3_RaceGameObserver.dll
+D:\C_Sharp_Practics\Practice10_ProgrammingPatterns\Task3_RaceGameObserver\obj\Debug\net8.0\refint\Task3_RaceGameObserver.dll
+D:\C_Sharp_Practics\Practice10_ProgrammingPatterns\Task3_RaceGameObserver\obj\Debug\net8.0\Task3_RaceGameObserver.pdb
+D:\C_Sharp_Practics\Practice10_ProgrammingPatterns\Task3_RaceGameObserver\obj\Debug\net8.0\Task3_RaceGameObserver.genruntimeconfig.cache
+D:\C_Sharp_Practics\Practice10_ProgrammingPatterns\Task3_RaceGameObserver\obj\Debug\net8.0\ref\Task3_RaceGameObserver.dll

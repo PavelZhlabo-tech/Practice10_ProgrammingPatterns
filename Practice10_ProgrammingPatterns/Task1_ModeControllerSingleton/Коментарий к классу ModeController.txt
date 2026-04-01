@@ -1,0 +1,73 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Practice10_ProgrammingPatterns
+{
+    public class ModeController
+    {
+        private static ModeController _instance;
+        //Это единственный экземпляр класса(Singleton).
+
+        //static - означает что поле свойство принадлежит классу, а не объекту
+
+        //ModeController - тип
+
+        //_instance - переменная, где хранится единственный объект
+
+        //То есть:
+
+        //объект‑замок, который используется вместе с lock для потокобезопасности. readonly поле только можно присвоить один раз 
+        private static readonly object _lock = new object();
+
+        private string _mode = "обычный"; // режим по умолчанию
+
+        // Приватный конструктор — нельзя создать объект извне
+        private ModeController() { }
+
+        //Чтобы нельзя было создать объект класса извне:
+
+        //var m = new ModeController(); // так делать нельзя
+        //Когда конструктор private, код выше вызовет ошибку.
+
+        //Это ключевой элемент Singleton:
+
+        //Мы запрещаем создание объектов через new, чтобы существовал только один экземпляр.
+
+        // Единственная точка доступа к объекту
+
+        //Как это работает в контексте Singleton
+        //В классе есть единственный способ получить объект:
+
+        //ModeController.Instance
+        //А создать его вручную нельзя, потому что конструктор закрыт.
+        public static ModeController Instance
+        {
+            get
+            {
+                lock (_lock)
+                {
+                    return _instance ??= new ModeController();
+                    //Оператор ??= означает:
+
+                    //«Если _instance равен null — создай новый объект и присвой его.
+                    //Если НЕ null — просто верни существующий.»
+                }
+            }
+            //Это — сердце паттерна Singleton.
+            //Он гарантирует, что в программе будет только один объект ModeController.
+        }
+
+        public void SetMode(string mode)
+        {
+            _mode = mode;
+        }
+
+        public string GetMode()
+        {
+            return _mode;
+        }
+    }
+}

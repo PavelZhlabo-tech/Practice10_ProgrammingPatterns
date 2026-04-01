@@ -1,0 +1,14 @@
+D:\C_Sharp_Practics\Practice10_ProgrammingPatterns\Task2_ReportDirectorTest\obj\Debug\net8.0\Task2_ReportDirectorTest.GeneratedMSBuildEditorConfig.editorconfig
+D:\C_Sharp_Practics\Practice10_ProgrammingPatterns\Task2_ReportDirectorTest\obj\Debug\net8.0\Task2_ReportDirectorTest.AssemblyInfoInputs.cache
+D:\C_Sharp_Practics\Practice10_ProgrammingPatterns\Task2_ReportDirectorTest\obj\Debug\net8.0\Task2_ReportDirectorTest.AssemblyInfo.cs
+D:\C_Sharp_Practics\Practice10_ProgrammingPatterns\Task2_ReportDirectorTest\obj\Debug\net8.0\Task2_ReportDirectorTest.csproj.CoreCompileInputs.cache
+D:\C_Sharp_Practics\Practice10_ProgrammingPatterns\Task2_ReportDirectorTest\bin\Debug\net8.0\Task2_ReportDirectorTest.exe
+D:\C_Sharp_Practics\Practice10_ProgrammingPatterns\Task2_ReportDirectorTest\bin\Debug\net8.0\Task2_ReportDirectorTest.deps.json
+D:\C_Sharp_Practics\Practice10_ProgrammingPatterns\Task2_ReportDirectorTest\bin\Debug\net8.0\Task2_ReportDirectorTest.runtimeconfig.json
+D:\C_Sharp_Practics\Practice10_ProgrammingPatterns\Task2_ReportDirectorTest\bin\Debug\net8.0\Task2_ReportDirectorTest.dll
+D:\C_Sharp_Practics\Practice10_ProgrammingPatterns\Task2_ReportDirectorTest\bin\Debug\net8.0\Task2_ReportDirectorTest.pdb
+D:\C_Sharp_Practics\Practice10_ProgrammingPatterns\Task2_ReportDirectorTest\obj\Debug\net8.0\Task2_ReportDirectorTest.dll
+D:\C_Sharp_Practics\Practice10_ProgrammingPatterns\Task2_ReportDirectorTest\obj\Debug\net8.0\refint\Task2_ReportDirectorTest.dll
+D:\C_Sharp_Practics\Practice10_ProgrammingPatterns\Task2_ReportDirectorTest\obj\Debug\net8.0\Task2_ReportDirectorTest.pdb
+D:\C_Sharp_Practics\Practice10_ProgrammingPatterns\Task2_ReportDirectorTest\obj\Debug\net8.0\Task2_ReportDirectorTest.genruntimeconfig.cache
+D:\C_Sharp_Practics\Practice10_ProgrammingPatterns\Task2_ReportDirectorTest\obj\Debug\net8.0\ref\Task2_ReportDirectorTest.dll
